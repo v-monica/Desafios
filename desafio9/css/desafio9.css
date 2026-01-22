@@ -1,0 +1,355 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+
+.stepper-sidebar {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 15px 0;
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.stepper-nav {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #333;
+}
+
+.step-circle {
+  width: 25px;
+  height: 25px;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+.step-circle:visited {
+    border-color: #230a69;
+    background-color: #230a69;
+    color: white;
+}
+
+.step-circle:hover {
+  border-color: #690a47;
+  cursor: pointer;
+  background-color: #690a47;
+  color: white;
+}
+
+
+.step-label {
+  font-size: 10px;
+  margin-top: 2px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f3f7;
+    overflow-x: hidden;
+}
+
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bg-decoration {
+    position: absolute;
+    top: 0;
+    left: -250px;
+    width: 500px;
+    height: 90%;
+    background: linear-gradient(to bottom, #e33ff7, #8e38ff);
+    border-bottom-left-radius: 250px;
+    border-bottom-right-radius: 250px;
+    z-index: -1;
+}
+
+.content-container {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    max-width: 1100px;
+    width: 90%;
+    transform: translateX(50px);
+}
+
+.phone-mockup {
+    background-color: white;
+    padding: 11px;
+    border-radius: 35px;
+    width: 250px;
+    box-shadow: 30px 30px 60px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+}
+
+.screen {
+    background-color: #f5f3f7;
+    border-radius: 25px;
+    height: 520px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.screen::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140px;
+    height: 20px;
+    background-color: white;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    z-index: 10;
+}
+
+.chat-header {
+    background: linear-gradient(to right, #e33ff7, #8e38ff);
+    padding: 35px 15px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.profile-img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 1px solid white;
+}
+
+.user-info h2 {
+    font-size: 11px;
+    margin: 0;
+}
+
+.user-info p {
+    font-size: 8px;
+    margin: 0;
+    opacity: 0.6;
+}
+
+.chat-body {
+    padding: 10px;
+    flex: 1;
+}
+
+.message, .dog-images, .booking-option {
+    opacity: 0;
+    animation: aparecerMensaje 0.5s ease forwards;
+}
+
+@keyframes aparecerMensaje {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.chat-body > *:nth-child(1) { animation-delay: 0.5s; }
+.chat-body > *:nth-child(2) { animation-delay: 1.2s; }
+.chat-body > *:nth-child(3) { animation-delay: 1.9s; }
+.chat-body > *:nth-child(4) { animation-delay: 2.6s; }
+.chat-body > *:nth-child(5) { animation-delay: 3.3s; }
+.chat-body > *:nth-child(6) { animation-delay: 4.0s; }
+.chat-body > *:nth-child(7) { animation-delay: 4.7s; }
+.chat-body > *:nth-child(8) { animation-delay: 5.4s; }
+
+.message {
+    font-size: 8px;
+    padding: 6px 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    max-width: 70%;
+}
+
+.message.left {
+    background-color: #ede5f5;
+    color: #9241c8;
+    border-bottom-left-radius: 4px;
+}
+
+.message.right {
+    background-color: white;
+    color: #6e5d7e;
+    margin-left: auto;
+    border-bottom-right-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.dog-images {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.dog-images img {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+}
+
+.booking-option {
+    background: linear-gradient(to right, #e33ff7, #8e38ff);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 12px 12px 12px 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    width: 75%;
+}
+
+.option-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.circle {
+    width: 12px;
+    height: 12px;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 50%;
+}
+
+.booking-option p {
+    font-size: 8px;
+    margin: 0;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.chat-footer {
+    padding: 10px;
+}
+
+.input-area {
+    background-color: white;
+    border-radius: 25px;
+    padding: 5px 5px 5px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+    color: #bbb;
+}
+
+.send-btn {
+    background-color: #3e2753;
+    color: white;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+.text-section {
+    max-width: 450px;
+}
+
+.text-section h1 {
+    color: #3e2753;
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+.text-section p {
+    color: #a39daa;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+@media (max-width: 800px) {
+    .bg-decoration {
+        width: 320px;
+        height: 55%;
+        left: -160px;
+        border-bottom-left-radius: 200px;
+        border-bottom-right-radius: 200px;
+    }
+
+    .content-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+        transform: none;
+        margin-left: 0;
+        padding: 40px 20px 80px;
+    }
+
+    .phone-mockup {
+        width: 245px;
+        margin: 0 auto;
+    }
+
+    .screen {
+        height: 490px;
+    }
+
+    .message, .dog-images, .booking-option {
+        opacity: 0;
+        animation: aparecerMensaje 0.5s ease forwards;
+    }
+
+    .text-section {
+        max-width: 100%;
+    }
+
+    .text-section h1 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .text-section p {
+        font-size: 16px;
+        line-height: 1.6;
+        padding: 0 15px;
+    }
+}

@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.stepper-sidebar {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 10px 0;
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+}
+
+.stepper-nav {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #333;
+}
+
+.step-circle:visited {
+    border-color: #230a69;
+    background-color: #230a69;
+    color: white;
+}
+
+
+.step-circle {
+  width: 25px;
+  height: 25px;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+.step-circle:hover {
+  border-color: #690a47;
+  cursor: pointer;
+  background-color: #690a47;
+}
+
+
+.step-label {
+  font-size: 10px;
+  margin-top: 2px;
+}
+
+body {
+    background-color: #0A0C1B;
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+main {
+    display: flex;
+    width: 90%;
+    align-items: stretch;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.leftCard {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    color: #ffffff;
+    background-color: #1C1938;
+    padding: 50px;
+    text-align: left;
+}
+
+.leftCard h1 {
+    font-size: 60px;
+    margin-bottom: 15px;
+    color: #ffffff;
+    font-family: 'Roboto', sans-serif;
+    margin: 30px;
+
+}
+
+.leftCard h1 span {
+    color: #9E59CE;
+}
+
+
+.leftCard p {
+    font-size: 25px;
+    line-height: 1.6;
+    color: #ffffffb7;
+    margin: 25px;
+}
+
+.aside p {
+    font-size: 18px;
+    color: #ffffffb7;
+    margin: 5px;
+}
+
+
+
+.aside {
+    margin: 30px;
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+}
+
+.aside h2 {
+    font-size: 30px;
+}
+
+
+
+.rightCard {
+    width: 50%;
+}
+
+.rightCard .img {
+    width: 100%;
+    height: 100%;
+}
+
+.rightCard img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    main {
+        flex-direction: column;
+        width: 100%;
+        max-width: 375px;
+        border-radius: 15px;
+        overflow: hidden;
+    }
+
+    
+    .rightCard {
+        width: 100%;
+        height: 250px;
+        order: -1;
+    }
+
+    .rightCard img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+  
+    .leftCard {
+        width: 100%;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .leftCard h1 {
+        font-size: 28px;
+        margin: 0 0 20px 0;
+        line-height: 1.2;
+    }
+
+    .leftCard p {
+        font-size: 16px;
+        margin: 0 0 30px 0;
+        line-height: 1.6;
+    }
+
+    
+    .aside {
+        flex-direction: column;
+        gap: 25px;
+        margin: 0;
+        align-items: center;
+    }
+
+    .aside h2 {
+        font-size: 24px;
+    }
+
+    .aside p {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+}
