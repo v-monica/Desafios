@@ -42,16 +42,16 @@
   font-size: 12px;
 }
 
-.step-circle:visited {
-    border-color: #230a69;
-    background-color: #230a69;
+.step-item.active .step-circle {
+    background-color: #7651DC; 
+    border-color: #7651DC;
     color: white;
 }
 
 .step-circle:hover {
-  border-color: #690a47;
+  border-color: #7651DC;
   cursor: pointer;
-  background-color: #690a47;
+  background-color: #7651DC;
   color: white;
 }
 
@@ -68,6 +68,7 @@ body {
     align-items: center;
     padding-top: 100px;
     letter-spacing: -2px;
+    margin-top: 40px;
 }
 
 main {
@@ -404,5 +405,33 @@ main {
         width: 85%;
         align-self: flex-start;
         margin: 1.5rem 0 0 -10px;
+    }
+}
+
+@media (max-width: 768px) {
+   
+
+    .stepper-sidebar {
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .step-circle {
+        width: 28px; 
+        height: 28px;
+        font-size: 12px;
+    }
+
+    .step-label {
+        display: none; 
+    }
+
+    .stepper-nav::before {
+        top: 14px; 
+    }
+
+    main {
+        width: 95%;
+        height: auto;
     }
 }

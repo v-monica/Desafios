@@ -44,15 +44,15 @@
 }
 
 .step-circle:hover {
-    border-color: #690a47;
+    border-color: #27B5B1;
     cursor: pointer;
-    background-color: #690a47;
+    background-color: #27B5B1;
     color: white;
 }
 
-.step-circle:visited {
-    border-color: #230a69;
-    background-color: #230a69;
+.step-item.active .step-circle {
+    background-color: #27B5B1; 
+    border-color: #27B5B1;
     color: white;
 }
 
@@ -227,5 +227,33 @@ button {
 
     button {
         width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+   
+
+    .stepper-sidebar {
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .step-circle {
+        width: 28px; 
+        height: 28px;
+        font-size: 12px;
+    }
+
+    .step-label {
+        display: none; 
+    }
+
+    .stepper-nav::before {
+        top: 14px; 
+    }
+
+    main {
+        width: 95%;
+        height: auto;
     }
 }

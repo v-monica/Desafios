@@ -43,16 +43,17 @@
   font-size: 12px;
 }
 
-.step-circle:visited {
-    border-color: #230a69;
-    background-color: #230a69;
+.step-item.active .step-circle {
+    background-color: #8e38ff; 
+    border-color: #8e38ff;
     color: white;
 }
 
+
 .step-circle:hover {
-  border-color: #690a47;
+  border-color: #8e38ff;
   cursor: pointer;
-  background-color: #690a47;
+  background-color: #8e38ff;
   color: white;
 }
 
@@ -351,5 +352,33 @@ body {
         font-size: 16px;
         line-height: 1.6;
         padding: 0 15px;
+    }
+}
+
+@media (max-width: 768px) {
+   
+
+    .stepper-sidebar {
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .step-circle {
+        width: 28px; 
+        height: 28px;
+        font-size: 12px;
+    }
+
+    .step-label {
+        display: none; 
+    }
+
+    .stepper-nav::before {
+        top: 14px; 
+    }
+
+    main {
+        width: 95%;
+        height: auto;
     }
 }
